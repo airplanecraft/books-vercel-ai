@@ -1,0 +1,12 @@
+body { margin: 0; color: #32152e; background: #f8f4ef; font: 1.1rem/1.5 system-ui, sans-serif }
+main { max-width: 31rem; margin: 12vh auto; padding: 1.4rem }
+header { letter-spacing: .12em; font: bold .85rem monospace; color: #713655 }
+h1 { font: bold clamp(2.6rem, 8vw, 4rem)/1.1 Georgia, serif; margin: .5em 0 .7em }
+div { display: flex; flex-wrap: wrap; gap: .7em; margin-top: .4rem }
+input, button, output { border-radius: .45rem; padding: .8em 1em }
+input { min-width: 0; flex: 1 1 10rem; border: 1px solid #735767; font: 1.2rem monospace }
+button { background: #401c45; color: white; font: inherit; border: none; cursor: pointer }
+:focus-visible { outline: 3px solid #a34109; outline-offset: 3px }
+output { display: block; background: #ffdf9c; margin: 1.5rem 0; overflow-wrap: anywhere; font-weight: 600 }
+output:empty { background: transparent }
+footer { border-top: 1px solid #baaeb4; padding-top: .9em; font-size: .9rem }

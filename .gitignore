@@ -1,0 +1,15 @@
+node_modules/
+.next/
+*.tsbuildinfo
+.env*
+out/
+practice-*/
+next-env.d.ts
+.DS_Store
+test-results/
+playwright-report/
+*.sqlite*
+*.db
+*.db-shm
+*.db-wal
+!**/fixtures/v1.sqlite

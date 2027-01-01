@@ -1,0 +1,1 @@
+{"name":"meeting-transfer","private":true,"type":"module","scripts":{"test":"node --test meeting.test.mjs"}}

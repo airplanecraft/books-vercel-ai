@@ -1,0 +1,26 @@
+{
+  "name": "chat-desk",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node dev.mjs",
+    "import": "node case.ts import",
+    "export": "node case.ts export",
+    "test": "tsc --noEmit && node --test lab.test.ts",
+    "fresh": "node fresh.mjs",
+    "exercise": "node exercise.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/react": "4.0.219",
+    "ai": "7.1.23",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26",
+    "@types/react": "19",
+    "@types/react-dom": "19",
+    "typescript": "5.9.3"
+  }
+}
