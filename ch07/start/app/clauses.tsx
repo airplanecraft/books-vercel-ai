@@ -2,6 +2,7 @@
 // Book: Chapter 7, section 7.4
 // Run: node dev.mjs --port 3507
 'use client'
+import { labels } from '../notices'
 import { useChat } from '@ai-sdk/react'
 import { useEffect, useRef, useState } from 'react'
 import type { DeskMessage } from '../parts'
@@ -41,8 +42,8 @@ export default function Clauses({order}:{order:string}) {
       <button ref={submit} disabled={busy}>Look up clause</button>
     </form><p role="status">{progress}</p>
     <section aria-labelledby="result"><h2 id="result" tabIndex={-1} ref={heading}>Lookup result</h2>
-      {tool?.state === 'input-available' && <p>Checking applicability…</p>}
-      {tool?.state === 'output-available' && !tool.output.count && <p>No applicable clause.</p>}
+      {tool?.state === 'input-available' && <p>{labels.checking}</p>}
+      {tool?.state === 'output-available' && !tool.output.count && <p>{labels.empty}</p>}
       {source && <article><h3>{source.data.id} · {source.data.product}</h3>
         <p>Edition {source.data.edition} · {source.data.from} to before {source.data.until}</p>
         <blockquote>{source.data.text}</blockquote></article>}
